@@ -51,7 +51,7 @@ dataset_info:
 
 ## 📄 Description
 
-This dataset is the official data source for the research paper **"Predictive and Economic Assessment of Methane Emissions from Bio-Slurry Amended Systems using Ensemble Machine Learning"**, accepted at **STI 2025** (*Awaiting Publication*).
+This dataset is the official data source for the research paper **"Predictive Assessment and Social-Cost Estimation of Methane Emissions in Bio-Slurry Amended Systems"**, published at **STI 2025** (DOI [10.1109/STI69347.2025.11367519](https://doi.org/10.1109/STI69347.2025.11367519)).
 
 It contains experimental data designed to predict methane emissions from bio-slurry amended agricultural systems. The dataset supports both **regression** (predicting exact emission values) and **classification** (categorizing emissions into Low, Medium, and High levels) tasks. It serves as a valuable resource for researchers working on environmental sustainability and climate change mitigation through machine learning.
 

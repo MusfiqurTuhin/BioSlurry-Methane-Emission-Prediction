@@ -7,7 +7,7 @@
 
 ## 📄 Context
 
-Methane emissions from agricultural systems, particularly bio-slurry amended soils, are a significant contributor to greenhouse gases. This dataset was collected as part of the research paper **"Predictive and Economic Assessment of Methane Emissions from Bio-Slurry Amended Systems using Ensemble Machine Learning"**, accepted at **STI 2025** (*Awaiting Publication*).
+Methane emissions from agricultural systems, particularly bio-slurry amended soils, are a significant contributor to greenhouse gases. This dataset was collected as part of the research paper **"Predictive Assessment and Social-Cost Estimation of Methane Emissions in Bio-Slurry Amended Systems"**, published at **STI 2025** (DOI [10.1109/STI69347.2025.11367519](https://doi.org/10.1109/STI69347.2025.11367519)).
 
 The goal of this dataset is to enable the development of robust machine learning models that can accurately predict methane emission levels based on various physicochemical parameters of the bio-slurry systems. This can aid in developing strategies to mitigate emissions and improve environmental sustainability.
 
@@ -15,7 +15,7 @@ The goal of this dataset is to enable the development of robust machine learning
 
 *   **GitHub Repository:** [BioSlurry-Methane-Emission-Prediction](https://github.com/MusfiqurTuhin/BioSlurry-Methane-Emission-Prediction)
 *   **Hugging Face Dataset:** [bioslurry-methane-emission](https://huggingface.co/datasets/musfiqurtuhin/bioslurry-methane-emission)
-*   **Paper:** *Awaiting Publication (STI 2025)*
+*   **Paper:** [10.1109/STI69347.2025.11367519](https://doi.org/10.1109/STI69347.2025.11367519) (STI 2025)
 
 ## 💾 Dataset Specifications
 
@@ -32,14 +32,14 @@ The dataset comprises experimental data collected from bio-slurry amended system
 
 We evaluated several machine learning models on this dataset using 5-Fold Cross-Validation. The **Stacking Regressor** demonstrated superior performance.
 
-| Model | R² Score |
+| Model | R² (mean ± SD) |
 | :--- | :--- |
-| **Stacking Regressor** | **0.6663** |
-| Random Forest | 0.6546 |
-| Linear Regression | 0.6485 |
-| CatBoost | 0.6415 |
-| LightGBM | 0.6029 |
-| XGBoost | 0.5106 |
+| **Stacking Regressor** | **0.6643 ± 0.0479** |
+| CatBoost | 0.6584 ± 0.0508 |
+| Random Forest | 0.6334 ± 0.0592 |
+| LightGBM | 0.6062 ± 0.1001 |
+| XGBoost | 0.5896 ± 0.0500 |
+| Linear Regression | 0.5000 ± 0.1137 |
 
 ## 🤝 Citation
 
